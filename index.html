@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lunch Menu Picker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Lunch decision helper</p>
+      <h1 id="page-title">What should we eat today?</h1>
+      <p class="hero-copy">
+        Pick a category or let the picker recommend a lunch menu for you.
+        The app is prepared for future location-based restaurant suggestions.
+      </p>
+    </section>
+
+    <section class="picker-card" aria-label="Lunch menu picker">
+      <div class="category-tabs" role="tablist" aria-label="Food categories">
+        <button class="category-button active" type="button" data-category="All">All</button>
+        <button class="category-button" type="button" data-category="Korean">Korean</button>
+        <button class="category-button" type="button" data-category="Chinese">Chinese</button>
+        <button class="category-button" type="button" data-category="Japanese">Japanese</button>
+        <button class="category-button" type="button" data-category="Western">Western</button>
+        <button class="category-button" type="button" data-category="Snack">Snack</button>
+      </div>
+
+      <article class="recommendation" aria-live="polite">
+        <span class="result-label">Today's recommendation</span>
+        <h2 id="menu-result">Bibimbap</h2>
+        <p id="category-result">Korean</p>
+      </article>
+
+      <button id="random-button" class="primary-button" type="button">
+        Recommend randomly
+      </button>
+    </section>
+
+    <section class="future-card" aria-labelledby="future-title">
+      <div>
+        <p class="eyebrow">Next step</p>
+        <h2 id="future-title">Location-based restaurant mode</h2>
+      </div>
+      <p>
+        A future API layer can use the selected menu, user location permission,
+        and nearby restaurant data to recommend actual places around the user.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
